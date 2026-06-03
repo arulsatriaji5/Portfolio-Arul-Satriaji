@@ -4,22 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arul Satriaji | Portfolio</title>
-
-  <!-- Bootstrap 5.3 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+ 
+  <!-- ===== EXTERNAL DEPENDENCIES ===== -->
+ 
+  <!-- Bootstrap 5.3 - CSS Framework -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+ 
   <!-- Bootstrap Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
-  <!-- Google Font -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+ 
+  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
-  <!-- Custom CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet" />
+ 
+  <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="style.css" />
 </head>
-
+ 
 <body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="80" tabindex="0">
-
-  <!-- Offcanvas Mobile Menu -->
+ 
+  <!-- ============================================================
+       OFFCANVAS MENU (Mobile Navigation)
+       Muncul dari kanan saat tombol hamburger diklik di layar kecil
+  ============================================================ -->
   <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar">
     <div class="offcanvas-header">
       <h5 class="offcanvas-title fw-bold">Arul Satriaji</h5>
@@ -27,101 +35,142 @@
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link text-white" href="#home" data-i18n="nav_home">Home</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#about" data-i18n="nav_about">About</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#skills" data-i18n="nav_skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#home"     data-i18n="nav_home">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#about"    data-i18n="nav_about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#skills"   data-i18n="nav_skills">Skills</a></li>
         <li class="nav-item"><a class="nav-link text-white" href="#projects" data-i18n="nav_projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#contact" data-i18n="nav_contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#gallery"  data-i18n="nav_gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contact"  data-i18n="nav_contact">Contact</a></li>
       </ul>
     </div>
   </div>
-
-  <!-- Navbar -->
-  <!-- Navbar -->
+ 
+  <!-- ============================================================
+       NAVBAR
+       Fixed di atas, dengan efek glassmorphism.
+       Urutan elemen diatur menggunakan order-lg-* untuk tampilan
+       yang berbeda antara mobile dan desktop.
+  ============================================================ -->
   <nav class="navbar navbar-expand-lg fixed-top py-3" id="main-nav">
     <div class="container">
-      
-      <!-- 1. Logo / Brand -->
+ 
+      <!-- 1. Brand / Logo -->
       <a class="navbar-brand fw-bold" href="#home">Arul Satriaji</a>
-
-      <!-- 2. Fitur Dark Mode & Bilingual (Dipindah ke sini agar selalu tampil di HP) -->
+ 
+      <!-- 2. Tombol Dark Mode & Toggle Bahasa
+           Ditempatkan di sini agar selalu tampil, baik di mobile maupun desktop -->
       <div class="d-flex align-items-center gap-2 ms-auto me-3 order-lg-3">
         <button id="langToggle" class="btn btn-sm btn-outline-primary fw-bold" style="width: 45px;">EN</button>
-        <button id="themeToggle" class="btn btn-sm btn-outline-secondary rounded-circle" style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
+        <button id="themeToggle" class="btn btn-sm btn-outline-secondary rounded-circle"
+                style="width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
           <i class="bi bi-moon-fill" id="themeIcon"></i>
         </button>
       </div>
-
-      <!-- 3. Tombol Hamburger Menu (Mobile) -->
-      <button class="navbar-toggler order-lg-4" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-label="Open navigation">
+ 
+      <!-- 3. Tombol Hamburger (hanya tampil di mobile) -->
+      <button class="navbar-toggler order-lg-4" type="button"
+              data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+              aria-label="Open navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-
-      <!-- 4. Menu Links (Sembunyi di HP, Tampil di Laptop) -->
+ 
+      <!-- 4. Menu Links (tersembunyi di mobile, tampil di desktop) -->
       <div class="collapse navbar-collapse justify-content-end order-lg-2 me-lg-4">
         <ul class="navbar-nav gap-lg-2">
-          <li class="nav-item"><a class="nav-link active" href="#home" data-i18n="nav_home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="nav_skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav_projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#home"     data-i18n="nav_home">Home</a></li>
+          <li class="nav-item"><a class="nav-link"        href="#about"    data-i18n="nav_about">About</a></li>
+          <li class="nav-item"><a class="nav-link"        href="#skills"   data-i18n="nav_skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link"        href="#projects" data-i18n="nav_projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link"        href="#gallery"  data-i18n="nav_gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link"        href="#contact"  data-i18n="nav_contact">Contact</a></li>
         </ul>
       </div>
-
+ 
     </div>
   </nav>
-
-  <!-- Hero -->
+ 
+ 
+  <!-- ============================================================
+       SECTION: HERO
+       Halaman utama dengan foto profil dan CTA (call-to-action)
+  ============================================================ -->
   <section id="home" class="hero-section d-flex align-items-center min-vh-100">
     <div class="container">
       <div class="row align-items-center justify-content-between g-5">
+ 
+        <!-- Teks Hero -->
         <div class="col-lg-7 text-center text-lg-start">
           <p class="hero-badge animate-fade-in-up" data-i18n="hero_badge">Portfolio Website</p>
           <h1 class="display-3 fw-bold animate-fade-in-up delay-1">
-            <span data-i18n="hero_hello">Hello, Saya</span> <span class="text-primary">Arul Satriaji</span>
+            <span data-i18n="hero_hello">Hello, Saya</span>
+            <span class="text-primary">Arul Satriaji</span>
           </h1>
           <p class="lead mt-3 mb-3 animate-fade-in-up delay-2" data-i18n="hero_role">
-            Informatics Student & Front-End Developer
+            Informatics Student &amp; Front-End Developer
           </p>
           <p class="hero-desc animate-fade-in-up delay-3" data-i18n="hero_desc">
-            Mahasiswa semester 4 yang berfokus membangun website yang modern dan fungsional. Saat ini saya sedang mendalami spesialisasi di bidang Front-End Development, desain UI/UX, dan mengeksplorasi integrasi Artificial Intelligence.
+            Mahasiswa semester 4 yang berfokus membangun website yang modern dan fungsional.
+            Saat ini saya sedang mendalami spesialisasi di bidang Front-End Development,
+            desain UI/UX, dan mengeksplorasi integrasi Artificial Intelligence.
           </p>
           <div class="d-flex gap-3 justify-content-center justify-content-lg-start mt-4 animate-fade-in-up delay-4">
-            <a href="#projects" class="btn btn-primary px-4" data-i18n="btn_work">View My Works</a>
-            <a href="#contact" class="btn btn-outline-primary px-4" data-i18n="btn_contact">Contact Me</a>
+            <a href="#projects" class="btn btn-primary px-4"         data-i18n="btn_work">View My Works</a>
+            <a href="#contact"  class="btn btn-outline-primary px-4" data-i18n="btn_contact">Contact Me</a>
           </div>
         </div>
+ 
+        <!-- Kartu Profil -->
         <div class="col-lg-4 text-center animate-fade-in-right delay-3">
           <div class="profile-card">
             <div class="profile-img overflow-hidden">
+              <!-- Fallback icon jika foto tidak ditemukan -->
               <i class="bi bi-person-circle d-none"></i>
-              <img src="foto saya.jpeg" alt="Arul Satriaji" class="img-fluid" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'; this.previousElementSibling.classList.remove('d-none');">
+              <img
+                src="foto saya.jpeg"
+                alt="Arul Satriaji"
+                class="img-fluid"
+                style="width: 100%; height: 100%; object-fit: cover;"
+                onerror="this.style.display='none'; this.previousElementSibling.classList.remove('d-none');"
+              />
             </div>
             <h5 class="mt-4 mb-1">Arul Satriaji</h5>
             <p class="mb-0 text-muted" data-i18n="profile_role">Web Developer</p>
           </div>
         </div>
+ 
       </div>
     </div>
   </section>
-
-  <!-- About -->
+ 
+ 
+  <!-- ============================================================
+       SECTION: ABOUT
+       Ringkasan tentang diri, pendidikan, fokus, tools, dan tujuan
+  ============================================================ -->
   <section id="about" class="section-padding">
     <div class="container">
       <div class="row align-items-center g-5">
+ 
+        <!-- Paragraf Deskripsi -->
         <div class="col-lg-5 animate-fade-in-left">
           <div class="section-card">
             <h2 data-i18n="nav_about">About Me</h2>
             <p data-i18n="about_p1">
-              Saya adalah mahasiswa Teknik Informatika di Universitas Hamzanwadi. Saat ini, fokus utama saya adalah mendalami secara intensif bidang Front-End Development dan mempelajari potensi pemanfaatan Artificial Intelligence (AI) dalam pengembangan perangkat lunak.
+              Saya adalah mahasiswa Teknik Informatika di Universitas Hamzanwadi. Saat ini,
+              fokus utama saya adalah mendalami secara intensif bidang Front-End Development
+              dan mempelajari potensi pemanfaatan Artificial Intelligence (AI) dalam
+              pengembangan perangkat lunak.
             </p>
             <p class="mb-0" data-i18n="about_p2">
-              Saya memiliki minat yang kuat pada penciptaan antarmuka pengguna (UI/UX) yang mulus dan intuitif. Melalui eksplorasi AI dan web programming, tujuan saya adalah membangun produk digital yang tidak hanya estetis, tetapi juga cerdas dan bernilai guna tinggi bagi penggunanya.
+              Saya memiliki minat yang kuat pada penciptaan antarmuka pengguna (UI/UX) yang
+              mulus dan intuitif. Melalui eksplorasi AI dan web programming, tujuan saya
+              adalah membangun produk digital yang tidak hanya estetis, tetapi juga cerdas
+              dan bernilai guna tinggi bagi penggunanya.
             </p>
           </div>
         </div>
+ 
+        <!-- Info Cards (Pendidikan, Fokus, Tools, Tujuan) -->
         <div class="col-lg-7 animate-fade-in-right">
           <div class="row g-3">
             <div class="col-md-6">
@@ -135,7 +184,7 @@
               <div class="info-box">
                 <i class="bi bi-code-slash"></i>
                 <h5 data-i18n="focus_title">Focus</h5>
-                <p data-i18n="focus_desc">Front-End Development & AI</p>
+                <p data-i18n="focus_desc">Front-End Development &amp; AI</p>
               </div>
             </div>
             <div class="col-md-6">
@@ -154,147 +203,194 @@
             </div>
           </div>
         </div>
+ 
       </div>
     </div>
   </section>
-
-  <!-- Skills -->
+ 
+ 
+  <!-- ============================================================
+       SECTION: SKILLS
+       Teknologi yang dikuasai, ditampilkan sebagai badge dengan ikon
+  ============================================================ -->
   <section id="skills" class="section-padding">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
         <h2 data-i18n="nav_skills">My Skills</h2>
-        <p class="section-subtitle" data-i18n="skills_sub">Teknologi dan tools yang saya gunakan dalam pengembangan produk.</p>
+        <p class="section-subtitle" data-i18n="skills_sub">
+          Teknologi dan tools yang saya gunakan dalam pengembangan produk.
+        </p>
       </div>
+ 
+      <!-- Skill Badges - Sumber ikon dari devicons CDN -->
       <div class="d-flex flex-wrap justify-content-center gap-3 animate-fade-in-up delay-1">
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="24" height="24"><span>Figma</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"          alt="Figma"      width="24" height="24"><span>Figma</span>
         </div>
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="24" height="24"><span>PHP</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"              alt="PHP"        width="24" height="24"><span>PHP</span>
         </div>
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="24" height="24"><span>HTML</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"          alt="HTML"       width="24" height="24"><span>HTML</span>
         </div>
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="24" height="24"><span>CSS</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"            alt="CSS"        width="24" height="24"><span>CSS</span>
         </div>
         <div class="skill-badge">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="24" height="24"><span>JavaScript</span>
         </div>
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="24" height="24"><span>Bootstrap</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"  alt="Bootstrap"  width="24" height="24"><span>Bootstrap</span>
         </div>
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="24" height="24"><span>Python</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"        alt="Python"     width="24" height="24"><span>Python</span>
         </div>
         <div class="skill-badge">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="24" height="24"><span>Git & GitHub</span>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"              alt="Git"        width="24" height="24"><span>Git &amp; GitHub</span>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Projects -->
+ 
+ 
+  <!-- ============================================================
+       SECTION: PROJECTS
+       Dua proyek unggulan: CuanTrack dan MOODUIT
+  ============================================================ -->
   <section id="projects" class="section-padding bg-soft">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
         <h2 data-i18n="projects_title">Featured Projects</h2>
-        <p class="section-subtitle" data-i18n="projects_sub">Proyek utama yang sedang dan telah saya kembangkan.</p>
+        <p class="section-subtitle" data-i18n="projects_sub">
+          Proyek utama yang sedang dan telah saya kembangkan.
+        </p>
       </div>
-
+ 
       <div class="row justify-content-center g-4">
-        
+ 
+        <!-- PROJECT 1: CuanTrack -->
         <div class="col-lg-6 col-md-6 animate-fade-in-up delay-1">
           <div class="project-card flex-column h-100">
-            
-            <div class="project-icon overflow-hidden bg-transparent border w-100" style="height: 250px; flex-shrink: 0; border-radius: 20px;">
-              <img src="me2-removebg-preview.png" alt="Logo CuanTrack" style="width: 100%; height: 100%; object-fit: contain; padding: 24px;">
+ 
+            <!-- Thumbnail / Logo -->
+            <div class="project-icon overflow-hidden bg-transparent border w-100"
+                 style="height: 250px; flex-shrink: 0; border-radius: 20px;">
+              <img src="me2-removebg-preview.png" alt="Logo CuanTrack"
+                   style="width: 100%; height: 100%; object-fit: contain; padding: 24px;" />
             </div>
-            
+ 
+            <!-- Konten Teks -->
             <div class="d-flex flex-column flex-grow-1 w-100 mt-2">
               <div class="mb-2">
                 <span class="badge bg-warning text-dark" data-i18n="badge_wip">Tugas UAS (Work in Progress)</span>
               </div>
               <h4>CuanTrack</h4>
               <p data-i18n="proj_cuantrack_desc" class="flex-grow-1">
-                CuanTrack adalah aplikasi web manajemen keuangan dan penganggaran. Karena portofolio ini merupakan tugas Ujian Tengah Semester (UTS), aplikasi CuanTrack saat ini masih dalam tahap pengembangan intensif dan akan menjadi target proyek untuk Ujian Akhir Semester (UAS) saya mendatang.
+                CuanTrack adalah aplikasi web manajemen keuangan dan penganggaran. Karena
+                portofolio ini merupakan tugas Ujian Tengah Semester (UTS), aplikasi CuanTrack
+                saat ini masih dalam tahap pengembangan intensif dan akan menjadi target proyek
+                untuk Ujian Akhir Semester (UAS) saya mendatang.
               </p>
               <div class="project-tags mb-4">
                 <span>Bootstrap 5.3</span><span>PHP</span><span>Laragon</span><span>UI/UX</span>
               </div>
-              <a href="https://arulsatriaji5.github.io/Cuan_Track/" class="btn btn-primary mt-auto align-self-start" data-i18n="btn_view">View Project</a>
+              <a href="https://arulsatriaji5.github.io/Cuan_Track/"
+                 class="btn btn-primary mt-auto align-self-start"
+                 data-i18n="btn_view">View Project</a>
             </div>
-
+ 
           </div>
         </div>
-
-<!-- Project 2: MOODUIT -->
+ 
+        <!-- PROJECT 2: MOODUIT -->
         <div class="col-lg-6 col-md-6 animate-fade-in-up delay-2">
-          <!-- Menambahkan class flex-column dan h-100 agar tinggi kartu sama rata -->
           <div class="project-card flex-column h-100">
-            
-            <!-- Logo Box (Di atas) -->
-            <div class="project-icon overflow-hidden bg-transparent border w-100" style="height: 250px; flex-shrink: 0; border-radius: 20px;">
-              <img src="Logo_mooduit.png" alt="Logo MOODUIT" style="width: 100%; height: 100%; object-fit: contain; padding: 24px;">
+ 
+            <!-- Thumbnail / Logo -->
+            <div class="project-icon overflow-hidden bg-transparent border w-100"
+                 style="height: 250px; flex-shrink: 0; border-radius: 20px;">
+              <img src="Logo_mooduit.png" alt="Logo MOODUIT"
+                   style="width: 100%; height: 100%; object-fit: contain; padding: 24px;" />
             </div>
-            
-            <!-- Text Area (Di bawah) -->
+ 
+            <!-- Konten Teks -->
             <div class="d-flex flex-column flex-grow-1 w-100 mt-2">
-              <!-- Label Event (Menggantikan placeholder transparan sebelumnya) -->
               <div class="mb-2">
                 <span class="badge bg-info text-dark" data-i18n="badge_vibe">Event Vibe Coding</span>
               </div>
               <h4>MOODUIT</h4>
               <p data-i18n="proj_mooduit_desc" class="flex-grow-1">
-                MOODUIT adalah proyek aplikasi pelacakan suasana hati (mood tracking) yang dikembangkan khusus untuk mengikuti event Vibe Coding. Proyek ini dibangun sepenuhnya menggunakan AI Studio, menunjukkan bagaimana kecerdasan buatan dapat mempercepat siklus pengembangan Front-End.
+                MOODUIT adalah proyek aplikasi pelacakan suasana hati (mood tracking) yang
+                dikembangkan khusus untuk mengikuti event Vibe Coding. Proyek ini dibangun
+                sepenuhnya menggunakan AI Studio, menunjukkan bagaimana kecerdasan buatan
+                dapat mempercepat siklus pengembangan Front-End.
               </p>
-              <!-- Menambahkan AI Studio ke dalam tag teknologi -->
               <div class="project-tags mb-4">
-                <span>AI Studio</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Tailwind CSS</span><span>React</span>
+                <span>AI Studio</span><span>HTML</span><span>CSS</span>
+                <span>JavaScript</span><span>Tailwind CSS</span><span>React</span>
               </div>
-              <a href="https://mooduit-vibe-coding.vercel.app/" class="btn btn-primary mt-auto align-self-start" data-i18n="btn_view">View Project</a>
+              <a href="https://mooduit-vibe-coding.vercel.app/"
+                 class="btn btn-primary mt-auto align-self-start"
+                 data-i18n="btn_view">View Project</a>
             </div>
-
+ 
           </div>
         </div>
-
+ 
       </div>
     </div>
   </section>
-
-  <!-- Gallery -->
+ 
+ 
+  <!-- ============================================================
+       SECTION: GALLERY
+       Kumpulan foto sertifikat dan penghargaan
+  ============================================================ -->
   <section id="gallery" class="section-padding">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
-        <h2 data-i18n="gallery_title">Certificates & Gallery</h2>
-        <p class="section-subtitle" data-i18n="gallery_sub">Kumpulan sertifikat dan penghargaan yang pernah saya raih.</p>
+        <h2 data-i18n="gallery_title">Certificates &amp; Gallery</h2>
+        <p class="section-subtitle" data-i18n="gallery_sub">
+          Kumpulan sertifikat dan penghargaan yang pernah saya raih.
+        </p>
       </div>
       <div class="row g-4">
         <div class="col-md-4 animate-fade-in-up delay-1">
           <div class="gallery-item overflow-hidden rounded-4 shadow-sm border border-light">
-            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_1e86243eac16032048d8d9903011b16a.png" alt="Certificate" class="img-fluid w-100" style="object-fit: cover; height: 250px;">
+            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_1e86243eac16032048d8d9903011b16a.png"
+                 alt="Certificate 1" class="img-fluid w-100"
+                 style="object-fit: cover; height: 250px;" />
           </div>
         </div>
         <div class="col-md-4 animate-fade-in-up delay-2">
           <div class="gallery-item overflow-hidden rounded-4 shadow-sm border border-light">
-            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_54a8b22840cfed6c2bfc968204aadcea (1).png" alt="Certificate" class="img-fluid w-100" style="object-fit: cover; height: 250px;">
+            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_54a8b22840cfed6c2bfc968204aadcea (1).png"
+                 alt="Certificate 2" class="img-fluid w-100"
+                 style="object-fit: cover; height: 250px;" />
           </div>
         </div>
         <div class="col-md-4 animate-fade-in-up delay-3">
           <div class="gallery-item overflow-hidden rounded-4 shadow-sm border border-light">
-            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_ebbb989e41e384b41eda4b72c21a50ea (1).png" alt="Certificate" class="img-fluid w-100" style="object-fit: cover; height: 250px;">
+            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_ebbb989e41e384b41eda4b72c21a50ea (1).png"
+                 alt="Certificate 3" class="img-fluid w-100"
+                 style="object-fit: cover; height: 250px;" />
           </div>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Contact -->
+ 
+ 
+  <!-- ============================================================
+       SECTION: CONTACT
+  ============================================================ -->
   <section id="contact" class="section-padding bg-soft">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
         <h2 data-i18n="nav_contact">Contact Me</h2>
-        <p class="section-subtitle" data-i18n="contact_sub">Mari terhubung! Jangan ragu untuk menghubungi saya melalui platform berikut.</p>
+        <p class="section-subtitle" data-i18n="contact_sub">
+          Mari terhubung! Jangan ragu untuk menghubungi saya melalui platform berikut.
+        </p>
       </div>
       <div class="row justify-content-center">
         <div class="col-lg-8">
@@ -302,13 +398,13 @@
             <a href="mailto:arulsatriaji5@gmail.com" class="contact-link">
               <i class="bi bi-envelope"></i><span>Email</span>
             </a>
-            <a href="https://github.com/arulsatriaji5" target="_blank" class="contact-link">
+            <a href="https://github.com/arulsatriaji5" target="_blank" rel="noopener" class="contact-link">
               <i class="bi bi-github"></i><span>GitHub</span>
             </a>
-            <a href="https://www.linkedin.com/in/arul-satriaji-1696a23a1?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-link">
+            <a href="https://www.linkedin.com/in/arul-satriaji-1696a23a1" target="_blank" rel="noopener" class="contact-link">
               <i class="bi bi-linkedin"></i><span>LinkedIn</span>
             </a>
-            <a href="https://www.instagram.com/arul_satriaji_?igsh=MWl3dzN6dzgwOGVmcg==" target="_blank" class="contact-link">
+            <a href="https://www.instagram.com/arul_satriaji_/" target="_blank" rel="noopener" class="contact-link">
               <i class="bi bi-instagram"></i><span>Instagram</span>
             </a>
           </div>
@@ -316,17 +412,23 @@
       </div>
     </div>
   </section>
-
-  <!-- Footer -->
+ 
+ 
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
   <footer class="footer py-4">
     <div class="container text-center">
-      <p class="mb-0">© 2026 Arul Satriaji. Built with Bootstrap 5.</p>
+      <p class="mb-0">&copy; 2026 Arul Satriaji. Built with Bootstrap 5.</p>
     </div>
   </footer>
-
-  <!-- Bootstrap JS -->
+ 
+ 
+  <!-- ===== SCRIPTS ===== -->
+  <!-- Bootstrap 5 Bundle (termasuk Popper.js) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- Custom JS -->
+  <!-- Custom Script -->
   <script src="script.js"></script>
+ 
 </body>
 </html>
