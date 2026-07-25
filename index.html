@@ -24,10 +24,6 @@
  
 <body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="80" tabindex="0">
  
-  <!-- ============================================================
-       OFFCANVAS MENU (Mobile Navigation)
-       Muncul dari kanan saat tombol hamburger diklik di layar kecil
-  ============================================================ -->
   <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar">
     <div class="offcanvas-header">
       <h5 class="offcanvas-title fw-bold">Arul Satriaji</h5>
@@ -35,30 +31,33 @@
     </div>
     <div class="offcanvas-body">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link text-white" href="#home"     data-i18n="nav_home">Home</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#about"    data-i18n="nav_about">About</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#skills"   data-i18n="nav_skills">Skills</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#projects" data-i18n="nav_projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#gallery"  data-i18n="nav_gallery">Gallery</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="#contact"  data-i18n="nav_contact">Contact</a></li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#home"     data-i18n="nav_home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#about"    data-i18n="nav_about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#skills"   data-i18n="nav_skills">Skills</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#projects" data-i18n="nav_projects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#gallery"  data-i18n="nav_gallery">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#contact"  data-i18n="nav_contact">Contact</a>
+        </li>
       </ul>
     </div>
   </div>
  
-  <!-- ============================================================
-       NAVBAR
-       Fixed di atas, dengan efek glassmorphism.
-       Urutan elemen diatur menggunakan order-lg-* untuk tampilan
-       yang berbeda antara mobile dan desktop.
-  ============================================================ -->
   <nav class="navbar navbar-expand-lg fixed-top py-3" id="main-nav">
     <div class="container">
  
-      <!-- 1. Brand / Logo -->
       <a class="navbar-brand fw-bold" href="#home">Arul Satriaji</a>
  
-      <!-- 2. Tombol Dark Mode & Toggle Bahasa
-           Ditempatkan di sini agar selalu tampil, baik di mobile maupun desktop -->
       <div class="d-flex align-items-center gap-2 ms-auto me-3 order-lg-3">
         <button id="langToggle" class="btn btn-sm btn-outline-primary fw-bold" style="width: 45px;">EN</button>
         <button id="themeToggle" class="btn btn-sm btn-outline-secondary rounded-circle"
@@ -90,15 +89,10 @@
   </nav>
  
  
-  <!-- ============================================================
-       SECTION: HERO
-       Halaman utama dengan foto profil dan CTA (call-to-action)
-  ============================================================ -->
   <section id="home" class="hero-section d-flex align-items-center min-vh-100">
     <div class="container">
       <div class="row align-items-center justify-content-between g-5">
  
-        <!-- Teks Hero -->
         <div class="col-lg-7 text-center text-lg-start">
           <p class="hero-badge animate-fade-in-up" data-i18n="hero_badge">Portfolio Website</p>
           <h1 class="display-3 fw-bold animate-fade-in-up delay-1">
@@ -119,11 +113,9 @@
           </div>
         </div>
  
-        <!-- Kartu Profil -->
         <div class="col-lg-4 text-center animate-fade-in-right delay-3">
           <div class="profile-card">
             <div class="profile-img overflow-hidden">
-              <!-- Fallback icon jika foto tidak ditemukan -->
               <i class="bi bi-person-circle d-none"></i>
               <img
                 src="foto saya.jpeg"
@@ -143,10 +135,6 @@
   </section>
  
  
-  <!-- ============================================================
-       SECTION: ABOUT
-       Ringkasan tentang diri, pendidikan, fokus, tools, dan tujuan
-  ============================================================ -->
   <section id="about" class="section-padding">
     <div class="container">
       <div class="row align-items-center g-5">
@@ -156,7 +144,7 @@
           <div class="section-card">
             <h2 data-i18n="nav_about">About Me</h2>
             <p data-i18n="about_p1">
-              Saya adalah mahasiswa Teknik Informatika di Universitas Hamzanwadi. Saat ini,
+              Saya adalah mahasiswa Pendidikan Informatika di Universitas Hamzanwadi. Saat ini,
               fokus utama saya adalah mendalami secara intensif bidang Front-End Development
               dan mempelajari potensi pemanfaatan Artificial Intelligence (AI) dalam
               pengembangan perangkat lunak.
@@ -177,7 +165,7 @@
               <div class="info-box">
                 <i class="bi bi-mortarboard"></i>
                 <h5 data-i18n="edu_title">Education</h5>
-                <p data-i18n="edu_desc">S1 Teknik Informatika, Universitas Hamzanwadi</p>
+                <p data-i18n="edu_desc">S1 Pendidikan Informatika, Universitas Hamzanwadi</p>
               </div>
             </div>
             <div class="col-md-6">
@@ -209,10 +197,6 @@
   </section>
  
  
-  <!-- ============================================================
-       SECTION: SKILLS
-       Teknologi yang dikuasai, ditampilkan sebagai badge dengan ikon
-  ============================================================ -->
   <section id="skills" class="section-padding">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
@@ -222,7 +206,6 @@
         </p>
       </div>
  
-      <!-- Skill Badges - Sumber ikon dari devicons CDN -->
       <div class="d-flex flex-wrap justify-content-center gap-3 animate-fade-in-up delay-1">
         <div class="skill-badge">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"          alt="Figma"      width="24" height="24"><span>Figma</span>
@@ -253,10 +236,6 @@
   </section>
  
  
-  <!-- ============================================================
-       SECTION: PROJECTS
-       Dua proyek unggulan: CuanTrack dan MOODUIT
-  ============================================================ -->
   <section id="projects" class="section-padding bg-soft">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
@@ -275,15 +254,12 @@
             <!-- Thumbnail / Logo -->
             <div class="project-icon overflow-hidden bg-transparent border w-100"
                  style="height: 250px; flex-shrink: 0; border-radius: 20px;">
-              <img src="me2-removebg-preview.png" alt="Logo CuanTrack"
+              <img src="Logo1.1.png" alt="Logo CuanTrack"
                    style="width: 100%; height: 100%; object-fit: contain; padding: 24px;" />
             </div>
  
             <!-- Konten Teks -->
             <div class="d-flex flex-column flex-grow-1 w-100 mt-2">
-              <div class="mb-2">
-                <span class="badge bg-warning text-dark" data-i18n="badge_wip">Tugas UAS (Work in Progress)</span>
-              </div>
               <h4>CuanTrack</h4>
               <p data-i18n="proj_cuantrack_desc" class="flex-grow-1">
                 CuanTrack adalah aplikasi web manajemen keuangan dan penganggaran. Karena
@@ -294,42 +270,7 @@
               <div class="project-tags mb-4">
                 <span>Bootstrap 5.3</span><span>PHP</span><span>Laragon</span><span>UI/UX</span>
               </div>
-              <a href="https://arulsatriaji5.github.io/Cuan_Track/"
-                 class="btn btn-primary mt-auto align-self-start"
-                 data-i18n="btn_view">View Project</a>
-            </div>
- 
-          </div>
-        </div>
- 
-        <!-- PROJECT 2: MOODUIT -->
-        <div class="col-lg-6 col-md-6 animate-fade-in-up delay-2">
-          <div class="project-card flex-column h-100">
- 
-            <!-- Thumbnail / Logo -->
-            <div class="project-icon overflow-hidden bg-transparent border w-100"
-                 style="height: 250px; flex-shrink: 0; border-radius: 20px;">
-              <img src="Logo_mooduit.png" alt="Logo MOODUIT"
-                   style="width: 100%; height: 100%; object-fit: contain; padding: 24px;" />
-            </div>
- 
-            <!-- Konten Teks -->
-            <div class="d-flex flex-column flex-grow-1 w-100 mt-2">
-              <div class="mb-2">
-                <span class="badge bg-info text-dark" data-i18n="badge_vibe">Event Vibe Coding</span>
-              </div>
-              <h4>MOODUIT</h4>
-              <p data-i18n="proj_mooduit_desc" class="flex-grow-1">
-                MOODUIT adalah proyek aplikasi pelacakan suasana hati (mood tracking) yang
-                dikembangkan khusus untuk mengikuti event Vibe Coding. Proyek ini dibangun
-                sepenuhnya menggunakan AI Studio, menunjukkan bagaimana kecerdasan buatan
-                dapat mempercepat siklus pengembangan Front-End.
-              </p>
-              <div class="project-tags mb-4">
-                <span>AI Studio</span><span>HTML</span><span>CSS</span>
-                <span>JavaScript</span><span>Tailwind CSS</span><span>React</span>
-              </div>
-              <a href="https://mooduit-vibe-coding.vercel.app/"
+              <a href="https://github.com/ArulsatriajiS/CuanTack"
                  class="btn btn-primary mt-auto align-self-start"
                  data-i18n="btn_view">View Project</a>
             </div>
@@ -341,11 +282,6 @@
     </div>
   </section>
  
- 
-  <!-- ============================================================
-       SECTION: GALLERY
-       Kumpulan foto sertifikat dan penghargaan
-  ============================================================ -->
   <section id="gallery" class="section-padding">
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
@@ -357,21 +293,21 @@
       <div class="row g-4">
         <div class="col-md-4 animate-fade-in-up delay-1">
           <div class="gallery-item overflow-hidden rounded-4 shadow-sm border border-light">
-            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_1e86243eac16032048d8d9903011b16a.png"
+            <img src="1.png"
                  alt="Certificate 1" class="img-fluid w-100"
                  style="object-fit: cover; height: 250px;" />
           </div>
         </div>
         <div class="col-md-4 animate-fade-in-up delay-2">
           <div class="gallery-item overflow-hidden rounded-4 shadow-sm border border-light">
-            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_54a8b22840cfed6c2bfc968204aadcea (1).png"
+            <img src="2.png"
                  alt="Certificate 2" class="img-fluid w-100"
                  style="object-fit: cover; height: 250px;" />
           </div>
         </div>
         <div class="col-md-4 animate-fade-in-up delay-3">
           <div class="gallery-item overflow-hidden rounded-4 shadow-sm border border-light">
-            <img src="https___learn.ioe-emp.org_wp-content_uploads_learn-press-cert_section_ebbb989e41e384b41eda4b72c21a50ea (1).png"
+            <img src="3.png"
                  alt="Certificate 3" class="img-fluid w-100"
                  style="object-fit: cover; height: 250px;" />
           </div>
@@ -380,11 +316,7 @@
     </div>
   </section>
  
- 
-  <!-- ============================================================
-       SECTION: CONTACT
-  ============================================================ -->
-  <section id="contact" class="section-padding bg-soft">
+
     <div class="container">
       <div class="text-center mb-5 animate-fade-in-up">
         <h2 data-i18n="nav_contact">Contact Me</h2>
@@ -413,10 +345,7 @@
     </div>
   </section>
  
- 
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
+
   <footer class="footer py-4">
     <div class="container text-center">
       <p class="mb-0">&copy; 2026 Arul Satriaji. Built with Bootstrap 5.</p>
@@ -425,7 +354,6 @@
  
  
   <!-- ===== SCRIPTS ===== -->
-  <!-- Bootstrap 5 Bundle (termasuk Popper.js) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <!-- Custom Script -->
   <script src="script.js"></script>
